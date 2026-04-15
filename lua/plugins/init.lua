@@ -72,9 +72,7 @@ return {
   -- },
   {
     "L3MON4D3/LuaSnip",
-    -- follow latest release.
     version = "v2.*", -- Replace <CurrentMajor> by the latest released major (first number of latest release)
-    -- install jsregexp (optional!).
     build = "make install_jsregexp",
   },
   {
@@ -91,7 +89,6 @@ return {
       return require "plugins.configs.null-ls"
     end,
   },
-
   {
     "olexsmir/gopher.nvim",
     ft = "go",
@@ -171,5 +168,5 @@ return {
         "docker-compose-language-service"
       },
     },
-  },
+  }
 }

@@ -25,6 +25,6 @@ M.lsp = {
 --       tabufline = {
 --          lazyload = false
 --      }
---}
+-- }
 
 return M

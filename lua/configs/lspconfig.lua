@@ -1,9 +1,9 @@
 -- EXAMPLE
 local on_attach = require("nvchad.configs.lspconfig").on_attach
 local capabilities = require("nvchad.configs.lspconfig").capabilities
-local util = require("lspconfig/util")
 
-vim.lsp.config('cmake', { on_attach = on_attach,
+vim.lsp.config('cmake', {
+  on_attach = on_attach,
   capabilities = capabilities,
 })
 
@@ -55,9 +55,9 @@ vim.lsp.config('gopls', {
 
 vim.lsp.config('rust_analyzer', {
   on_attach = on_attach,
-  capabilities = capabilities,
   filetypes = { "rust" },
-  root_dir = util.root_pattern("Cargo.toml"),
+  capabilities = capabilities,
+  -- root_dir = util.root_pattern("Cargo.toml"),
   settings = {
     ['rust_analyzer'] = {
       cargo = {
@@ -77,14 +77,5 @@ vim.lsp.config('svelte-language-server', {
   capabilities = capabilities
 })
 
-vim.lsp.enable('svelte-language-server')
-vim.lsp.enable('lua_ls')
-vim.lsp.enable('gopls')
-vim.lsp.enable('rust_analyzer')
-vim.lsp.enable('clangd')
-vim.lsp.enable('pyright')
-vim.lsp.enable('tailwindcss')
-vim.lsp.enable('ts_ls')
-vim.lsp.enable('bashls')
-vim.lsp.enable('docker_compose_language_service')
-vim.lsp.enable('cmake')
+vim.lsp.enable({ "rust_analyzer", "clangd", "pyright", "tailwindcss", "svelte-language-server",
+  "docker_compose_language_service", "cmake", "gopls", "lua_ls", "bashls", "ts_ls"})

@@ -61,15 +61,15 @@ return {
       })
     end
   },
-  {
-    "nvim-treesitter/nvim-treesitter",
-    opts = {
-      ensure_installed = {
-        "vim", "lua", "vimdoc",
-        "html", "css", "cmake", "java", "javascript", "typescript", "tsx", "go", "rust"
-      },
-    },
-  },
+  -- {
+  --   "nvim-treesitter/nvim-treesitter",
+  --   opts = {
+  --     ensure_installed = {
+  --       "vim", "lua", "vimdoc",
+  --       "html", "css", "cmake", "java", "javascript", "typescript", "tsx", "go", "rust"
+  --     },
+  --   },
+  -- },
   {
     "L3MON4D3/LuaSnip",
     -- follow latest release.

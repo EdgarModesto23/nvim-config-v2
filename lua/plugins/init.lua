@@ -61,15 +61,17 @@ return {
       })
     end
   },
-  -- {
-  --   "nvim-treesitter/nvim-treesitter",
-  --   opts = {
-  --     ensure_installed = {
-  --       "vim", "lua", "vimdoc",
-  --       "html", "css", "cmake", "java", "javascript", "typescript", "tsx", "go", "rust"
-  --     },
-  --   },
-  -- },
+  {
+    "nvim-treesitter/nvim-treesitter",
+    branch = "main",
+    build = ":TSUpdate",
+    opts = {
+      ensure_installed = {
+        "vim", "lua", "vimdoc",
+        "html", "css", "cmake", "java", "javascript", "typescript", "tsx", "go", "rust"
+      },
+    },
+  },
   {
     "L3MON4D3/LuaSnip",
     version = "v2.*", -- Replace <CurrentMajor> by the latest released major (first number of latest release)

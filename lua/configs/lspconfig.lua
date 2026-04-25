@@ -38,6 +38,11 @@ vim.lsp.config('pyright', {
   filetypes = { "python" },
 })
 
+vim.lsp.config('dockerls', {
+  on_attach = on_attach,
+  capabilities = capabilities,
+})
+
 vim.lsp.config('clangd', {
   on_attach = function(client, bufnr)
     client.server_capabilities.signatureHelpProvider = false
@@ -76,5 +81,5 @@ vim.lsp.config('svelte-language-server', {
   capabilities = capabilities
 })
 
-vim.lsp.enable({ "rust_analyzer", "clangd", "pyright", "tailwindcss", "svelte-language-server",
-  "docker_compose_language_service", "cmake", "gopls", "lua_ls", "bashls", "ts_ls"})
+vim.lsp.enable({ "rust_analyzer", "clangd", "pyright", "tailwindcss", "svelte-language-server", "dockerls",
+  "docker_compose_language_service", "cmake", "gopls", "lua_ls", "bashls", "ts_ls" })
